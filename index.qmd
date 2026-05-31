@@ -23,7 +23,7 @@ Atlas nacional histórico e interactivo que integra datos meteorológicos  con c
 - Capas de vulnerabilidad energética.
 - GIS, Python, Shiny.
 
-Proyecto de grupo: V. Zúñiga (ENES León),K. Cedano, O. Rodríguez, G. Barrios.
+Proyecto de grupo: V. Zúñiga (ENES León), K. Cedano, O. Rodríguez, G. Barrios.
 
 
 ## P2: Asistente IA PAPIME PE108826 {background-color="#1b3a6b"}
@@ -82,5 +82,6 @@ Caracterizar y modelar a gran escala la vivienda en México para determinar cons
 [transferencia de calor]{style="font-size:2.1em; color:#ffffff; font-weight:700;"}
 [bioclimática]{style="font-size:1.9em; color:#f2c200;"}
 [IA generativa en educación]{style="font-size:1.8em; color:#cdd8ea;"}
+[LaTA+]{style="font-size:2.0em; color:#ffffff; font-weight:700;"}
 :::
 

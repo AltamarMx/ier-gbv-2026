@@ -1,0 +1,19 @@
+project:
+  type: default
+  output-dir: docs
+
+lang: es
+
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    progress: true
+    history: false
+    controls: true
+    transition: slide
+    width: 1280
+    height: 720
+    incremental: false
+    center: false
+    hash: true

@@ -1,0 +1,86 @@
+---
+title: "Bioclimatismo, energía y ciencia de datos para tomar decisiones"
+subtitle: "Cuatro proyectos a distintas escalas"
+author: "Guillermo Barrios del Valle"
+date: "2026-05-31"
+lang: es
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+---
+
+## P1: Atlas Nacional PAPIIT AG102026 {background-color="#1b3a6b"}
+
+::: {style="color:#f2c200; font-size:1.1em"}
+Atlas nacional histórico e interactivo que integra datos meteorológicos  con capas de vulnerabilidad energética, para analizar y proponer escenarios e índices.
+:::
+
+
+
+- Integra  datos ERA5, INEGI.
+- Plataforma abierta, escalable, colaborativa (FAIR).
+- Capas de vulnerabilidad energética.
+- GIS, Python, Shiny.
+
+Proyecto de grupo: V. Zúñiga (ENES León),K. Cedano, O. Rodríguez, G. Barrios.
+
+
+## P2: Asistente IA PAPIME PE108826 {background-color="#1b3a6b"}
+
+::: {style="color:#f2c200; font-size:1.1em"}
+Asistente especializado en diseño bioclimático y energía en edificaciones, con perspectiva de género, base de conocimiento personalizada y contexto constructivo mexicano.
+:::
+
+- OpenClaw,  LLM local y comunicación vía Telegram.
+- Base de conocimiento actualizable, generada con la propuesta de Karpathy, navegable por el LLM y por personas.
+- Software libre y despliegue local.
+- Documentado para ser replicado.
+- Perspectiva de género y personalidad con enfoque pedagógico.
+
+Equipe: Nicté Luna, Jackeline Bucio, Erick Degante, G. Barrios.
+
+## P3: Eficiencia energética y monitoreo {background-color="#1b3a6b"}
+
+::: {style="color:#f2c200; font-size:1.1em"}
+Eficiencia energética con bioclimática, instrumentación y transferencia de calor para optimizar espacios  de la UNAM
+:::
+
+
+
+- MUAC — propuesta en proceso de eficiencia energética. Consume en un mes lo que el IER en un año.
+- SITE del IER — optimización energética del aire acondicionado + instrumentación del centro de datos.
+- Nuevo edificio de docencia— monitoreo del desempeño energético y del confort térmico.
+
+
+Equipe: Jorge Wong, Anabel Hernández, Guillermo Ramírez, Ramón Tovar, G. Barrios.
+
+## P4: Ciencia de datos para vivienda {background-color="#1b3a6b"}
+
+::: {style="color:#f2c200; font-size:1.1em"}
+Caracterizar y modelar a gran escala la vivienda en México para determinar consumo eléctrico por AA, confort térmico y huella de CO₂ operacional y embebido.
+:::
+
+
+- Consumo eléctrico → perfiles de ocupación → arquetipos → modelado masivo.
+- Salidas: confort térmico, CO₂ operacional y CO₂ embebido.
+- Metodología propia para estimar consumo eléctrico mensual a partir de datos del INEGI.
+
+
+##  Fortalezas {background-color="#1b3a6b"}
+
+::: {style="text-align:center; line-height:1.6; padding:0.5em 1em;"}
+[ciencia de datos]{style="font-size:2.6em; color:#f2c200; font-weight:700;"}
+[modelado]{style="font-size:2.1em; color:#ffffff;"}
+[Python]{style="font-size:2.3em; color:#f2c200; font-weight:700;"}
+[series temporales]{style="font-size:1.7em; color:#cdd8ea;"}
+[IoT]{style="font-size:2.2em; color:#ffffff; font-weight:700;"}
+[confort térmico]{style="font-size:1.9em; color:#f2c200;"}
+[reproducibilidad]{style="font-size:1.8em; color:#cdd8ea;"}
+[instrumentación con hardware libre]{style="font-size:1.6em; color:#ffffff;"}
+[vivienda]{style="font-size:2.0em; color:#f2c200;"}
+[transferencia de calor]{style="font-size:2.1em; color:#ffffff; font-weight:700;"}
+[bioclimática]{style="font-size:1.9em; color:#f2c200;"}
+[IA generativa en educación]{style="font-size:1.8em; color:#cdd8ea;"}
+:::
+

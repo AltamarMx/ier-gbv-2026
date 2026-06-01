@@ -67,7 +67,7 @@ Caracterizar y modelar a gran escala la vivienda en México para determinar cons
 - Metodología propia para estimar consumo eléctrico mensual a partir de datos del INEGI.
 
 
-##  Fortalezas {background-color="#1b3a6b"}
+## {background-color="#1b3a6b"}
 
 ::: {style="text-align:center; line-height:1.6; padding:0.5em 1em;"}
 [ciencia de datos]{style="font-size:2.6em; color:#f2c200; font-weight:700;"}

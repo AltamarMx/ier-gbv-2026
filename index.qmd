@@ -23,7 +23,7 @@ Atlas nacional histórico e interactivo que integra datos meteorológicos  con c
 - Capas de vulnerabilidad energética.
 - GIS, Python, Shiny.
 
-Proyecto de grupo: V. Zúñiga (ENES León), K. Cedano, O. Rodríguez, G. Barrios.
+Proyecto de grupo: V. Zúñiga (ENES León), K. Cedano, O. Rodríguez, Abdelaly Rivera, Kevin Alquicira, G. Barrios.
 
 
 ## P2: Asistente IA PAPIME PE108826 {background-color="#1b3a6b"}
